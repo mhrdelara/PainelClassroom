@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: hsla(239, 26%, 37%, 1);
+    width: 1215px;
+    height: 316px;
+    border-radius: 20px;
+    background-image: url(./Livros-removebg-preview\ 1.svg);
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: contain;
+    padding: 10px
+}
+
+button{
+    display: flex;
+
+}
+
+#tudo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#personalizar{
+    display: flex;
+    justify-content: flex-end;
+    background-color: white;
+    width: 216px;
+    height: 56px;
+    border-radius: 50px;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#corPersonalizar{
+    color: hsla(207, 100%, 68%, 1);
+    font-size: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+#baixo{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.cima{
+    display: flex;
+    height: 245px;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.ds2{
+    color: rgb(255, 255, 255);
+    height: 48px;
+    font-size: 48px;
+}
+
+.fotoCabecalho{
+    display: flex;
+}
+
+aside{
+    display: flex;
+    height: 318px;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.asideCima{
+    display: flex;
+    flex-direction: column;
+    height: 102px;
+    width: 229px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 4px #0000004a;
+    justify-content: space-around;
+}
+
+.Acima{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Abaixo{
+    display: flex;
+    justify-content: space-around;
+}
+
+.conteudo{
+    display: flex;
+    width: 1215px;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+main{
+    display: flex;
+
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.asideBaixo{
+    display: flex;
+    flex-direction: column;
+    height: 180px;
+    width: 229px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 4px #0000004a;
+    justify-content: space-around;
+}
+
+
+
+.meio{
+    font-size: 16px;
+    color: hsla(0, 0%, 47%, 1);
+}
+
+.Tudoesquerda{
+    display: flex;
+    width: 30%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.cor_letra{
+    color: hsla(207, 100%, 68%, 1);
+}
+
+.letra_cor{
+    color: hsla(0, 0%, 47%, 1);
+}
+
+.Abaixo2{
+    color: hsla(207, 100%, 68%, 1);
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+}
+
+.quadrado1{
+    display: flex;
+    flex-direction: row;
+    height: 91px;
+    width: 900px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 4px #0000004a;
+    justify-content: space-between;
+}
+
+.esquerda{
+    display: flex;
+    align-items: center;
+    width: 496px;
+    justify-content: space-around;
+}
+
+.direita{
+    display: flex;
+    align-items: center;
+}
+
+.corLetra{
+    color: hsla(0, 1%, 53%, 1);
+    font-size: 24px;
+}
+
+.quadrado2{
+    display: flex;
+    flex-direction: row;
+    height: 91px;
+    width: 900px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 4px #0000004a;
+    justify-content: space-between;
+}
+
+.corLetra2{
+    color: hsla(0, 1%, 53%, 1);
+    font-size: 20px;
+}
+
+.corHora{
+    color: hsla(0, 1%, 53%, 1);
+    font-size: 16px;
+}
+
+.esquerda2{
+    display: flex;
+    align-items: center;
+    width: 725px;
+    justify-content: space-around;
+}
+
+.direita2{
+    display: flex;
+    align-items: center;
+    width: 30px;
+}
+
+.quadrado3{
+    display: flex;
+    flex-direction: row;
+    height: 91px;
+    width: 900px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 4px #0000004a;
+    justify-content: space-between;
+}  
+
+.esquerda3{
+    display: flex;
+    align-items: center;
+    width: 725px;
+    justify-content: space-around;
+}
+
+.direita3{
+    display: flex;
+    align-items: center;
+    width: 30px;
+}
